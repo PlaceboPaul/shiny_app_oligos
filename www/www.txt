@@ -1,0 +1,4 @@
+# www folder contains information
+    # figure
+    # sequence
+    # product sheet

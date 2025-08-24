@@ -1,0 +1,38 @@
+LOCUS       DummyVector   3150 bp    DNA     circular SYN 23-AUG-2025
+DEFINITION  Dummy plasmid vector for demonstration.
+ACCESSION   DUMMY0001
+VERSION     DUMMY0001.1
+KEYWORDS    plasmid, cloning vector, dummy.
+SOURCE      Synthetic DNA construct
+  ORGANISM  Synthetic construct
+            Other sequences; artificial sequences.
+REFERENCE   1  (bases 1 to 3150)
+  AUTHORS   ChatGPT
+  TITLE     Direct Submission
+  JOURNAL   Unpublished
+FEATURES             Location/Qualifiers
+     source          1..3150
+                     /organism="Synthetic construct"
+                     /mol_type="other DNA"
+                     /plasmid="DummyVector"
+     promoter        100..250
+                     /label="CMV promoter"
+     misc_feature    251..500
+                     /label="MCS (multiple cloning site)"
+     CDS             501..1250
+                     /gene="GFP"
+                     /label="Green Fluorescent Protein"
+                     /translation="MVSILVLLSVLLSVLLSVLLSVLLSVLLSVLLS"
+     CDS             complement(2000..2860)
+                     /gene="bla"
+                     /label="Ampicillin resistance"
+                     /translation="MKQSTIALAVLTLFTACGGILAGKKKVLIVVVVVVVV"
+     rep_origin      2900..3150
+                     /label="ColE1 origin"
+ORIGIN
+        1 atgcgtacgt agctagctag cgtagctagc tacgatcgta gctagctagc gtacgtagct
+       61 agctacgatc gtagctagct agcgatcgat cgtacgtagc tagctacgat cgtagctagc
+      121 gtagctagcg tacgtagcta gctacgatcg tagctagcta gcgtacgtag ctagctacga
+      181 tcgtagctag ctagcgtacg tagctagcta cgatcgtagc tagctagcgt acgtagctag
+      ... (repeat until 3150 bp) ...
+//
