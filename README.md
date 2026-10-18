@@ -4,7 +4,7 @@ Research Assistant at DKFZ, Heidelberg, 2022
 
 
 ## Objective 
-Build an [R-Shiny](https://shiny.posit.co/) web interface for a DNA oligomer distribution service. The Shiny app needs to accept DNA sequences as input and provide customizable plasmid vector options. After screening the input sequences for under certain compatibility criteria, the customer has to receive a price estimate and directions on how to contact and submit an order to the service.
+Build an [R-Shiny](https://shiny.posit.co/) web interface for a DNA oligomer distribution service. The Shiny app needs to accept DNA sequences as input and provide customizable plasmid vector options. After screening the input sequences under certain compatibility criteria, the customer has to receive a price estimate and directions on how to contact and submit an order to the service.
 
 ## Project Structure
 * `app.R`: Main Shiny app. Execute this file to launch app.  
